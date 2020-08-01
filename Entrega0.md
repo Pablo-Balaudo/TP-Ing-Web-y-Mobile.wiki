@@ -8,6 +8,10 @@
 (https://bitbucket.org/Santiago-Castellano/ing-web/wiki/Entrega1)
 * _Positivo:_ Los estadísticos, y su facilidad de consulta, posibilitan un aumento en la productividad de la empresa. Las funcionalidades del sistema, orientadas a la optimización de la atención al cliente, mejoran la experiencia de las personas en los restaurantes.
 * _Negativo:_ Se requiere capacitación en mozos y cocineros para utilizar la aplicación.
+
+**Ranking**
+1. Restaurantes
+2. Beauty daily
 ## Justificación del proyecto
 -
 ## Análisis competitivo
