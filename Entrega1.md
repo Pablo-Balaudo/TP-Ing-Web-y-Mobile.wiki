@@ -78,7 +78,6 @@ _**Desventajas:**_
 + Ninguna fotografía de restaurante o de comida se puede visualizar.
 
 
-
 ### **App para cines**
 _**Grupo:**_ 5
 
@@ -96,6 +95,44 @@ _**Desventajas:**_
 + El proceso para que los usuarios puedan registrarse lanza un error al intentar registrarse, y como el proceso no se realiza de forma atómica, el registro se lleva a cabo de forma incompleta y el mail y nombre de cuenta usados no se pueden volver a utilizar en un nuevo registro de usuario, además que no te toma la contraseña al iniciar sesión. 
 + La página de inicio posee un visualizador de imágenes que no muestra nada relevante y no muestra una función discernible.
 + La mayoría de las funciones requieren crearse una cuenta e iniciar sesión para poder realizarse, tales como dejar un comentario, votar o siquiera ver el estado de las votaciones, por lo que no puedo comprobar si la pagina web cumple con su objetivo.
+
+### Aula virtual
+
+_**Grupo:**_ 6
+
+_**Integrantes:**_  Jacobo Said, Porchietto Santiago y Trulli Agustín
+
+_**Página web:**_ http://virtualclassroom-3.apphb.com/
+
+_**Proyecto:**_  Un entorno digital perteneciente a UCSE el cual permite que el estudiante acceda al material de estudio, y, a su vez, interactúe con el profesor y con otros estudiantes.
+
+_**Ventajas:**_
++ Brinda bastante información acerca de las materas para inscribirse.
++ Permite realizar búsquedas de materias sin registrarse.
+
+_**Desventajas:**_  
++ No aplica el protocolo HTTPS, por lo que la información enviada y recibida puede encontrarse comprometida.
++ El mail de confirmación de cuenta nunca llega, por lo que ninguna cuenta se puede validar.
++ El idioma de la página web no está bien definido (a veces está en inglés y otras en español).
+
+
+### Pedidos y delivery de alimentos
+
+_**Grupo:**_ 7
+
+_**Integrantes:**_  Bitschin Ezequiel, Moreno Agustina y Pastore Federico
+
+_**Página web:**_ https://tp-ingenieria-web.herokuapp.com/
+
+_**Proyecto:**_  Una pagina web para buscar restaurantes y ordenar comida.
+
+_**Ventajas:**_
++ Posee un apartado estético moderno.
++ Permite realizar búsquedas sin estar registrado.
+
+_**Desventajas:**_  
++ Genera un error al intentar registrarse, impidiendo acceder a la mayor parte del contenido del sitio.
+
 
 ### Alquiler de "cosas" (no inmuebles)
 
@@ -123,15 +160,14 @@ _**Desventajas:**_
 
 
 
-
 >**Ranking**
 >1. Oferta y demanda de trabajo
->2. 
->3.
->4.
->5.
->6. App para cines
->7.
+>2. Aula virtual
+>3. Menú y toma de pedidos en restaurantes
+>4. Boliches Nocturnos
+>5. App para cines
+>6. Pedidos y delivery de alimentos
+>7. App para servicios de belleza
 
 
 
