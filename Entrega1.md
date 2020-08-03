@@ -288,7 +288,7 @@ La idea es crear una comunidad que produzca contenido de arte pixelado.
 * _Objetivo a corto plazo:_ crear junto a la comunidad que le sigue una escena elaborada en la cuadrícula.
 * _Experiencia con la tecnología:_ utiliza una tableta de dibujo profesional.
 
-### Escenarios de uso
+## Escenarios de uso
 **Usuario desea pintar en la cuadrícula**
 
 Carles Herrera quiere empezar a utilizar {Inserte nombre del sitio} para pintar en la cuadrícula una versión pixelada de su personaje favorito. Para lograr lo anterior, entra al sitio desde su computadora, selecciona un pixel a pintar en la cuadrícula y el color deseado, luego confirma su acción. La cuadrícula se verá afectada por su acción y podrá visualizar el resultado en su pantalla. Para seguir pintando deberá seguir las reglas del juego y volver más tarde o usar habilidades (si es que posee los puntos requeridos). Todo esto requiere que Carles Herrera se encuentre logueado en el sitio web, en caso contrario deberá registrarse y confirmar dicho registro con su correo electrónico.
