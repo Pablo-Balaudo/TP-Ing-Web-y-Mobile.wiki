@@ -107,10 +107,11 @@ _**Página web:**_ https://proyalquileres.herokuapp.com/
 
 _**Proyecto:**_ Una aplicación para conectar a las personas que necesitan disponer de un bien por un corto período de tiempo, con particulares o empresas que puedan satisfacer esa demanda.
 
-_**Aclaración:**_ La página web se encuentra caída, por lo que solo puedo analizar la documentación que explica en que consiste el proyecto.
+_**Aclaración:**_ La página web se encuentra caída, por lo que solo puedo analizar la documentación que explica en que consiste el proyecto y no puedo incluir este caso al ranking.
 
 _**Ventajas:**_
 + Concepto original y útil que fomenta la libertad económica.
+
 _**Desventajas:**_  
 + Resultaría complicado el seguimiento de los artículos alquilados para evitar robos.
 + Puede generar pérdidas económicas para los sectores que fabrican y vender los productos alquilados.
@@ -123,9 +124,17 @@ _**Desventajas:**_
 
 
 
-**Ranking**
-1. Restaurantes
-2. Beauty daily
+>**Ranking**
+>1. Oferta y demanda de trabajo
+>2. 
+>3.
+>4.
+>5.
+>6. App para cines
+>7.
+
+
+
 ## Justificación del proyecto
 
 El proyecto consiste en una pagina web que contenga un Juego, una Galería, un Foro, y Misceláneos como Contactos y Acerca De. 
