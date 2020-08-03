@@ -116,7 +116,22 @@ _**Desventajas:**_
 + El mail de confirmación de cuenta nunca llega, por lo que ninguna cuenta se puede validar.
 + El idioma de la página web no está bien definido (a veces está en inglés y otras en español).
 
+### Pedidos y delivery de alimentos
 
+_**Grupo:**_ 7
+
+_**Integrantes:**_  Bitschin Ezequiel, Moreno Agustina y Pastore Federico
+
+_**Página web:**_ https://tp-ingenieria-web.herokuapp.com/
+
+_**Proyecto:**_  Una pagina web para buscar restaurantes y ordenar comida.
+
+_**Ventajas:**_
++ Posee un apartado estético moderno.
++ Permite realizar búsquedas sin estar registrado.
+
+_**Desventajas:**_  
++ Genera un error al intentar registrarse, impidiendo acceder a la mayor parte del contenido del sitio.
 
 ### Alquiler de "cosas" (no inmuebles)
 
@@ -137,22 +152,14 @@ _**Desventajas:**_
 + Puede generar pérdidas económicas para los sectores que fabrican y vender los productos alquilados.
 
 
-
-
-
-
-
-
-
 >**Ranking**
->1. x
->2. Oferta y demanda de trabajo
->3. Aula virtual
->4. Menú y toma de pedidos en restaurantes
->5. Boliches Nocturnos
->6. App para cines
+>1. Oferta y demanda de trabajo
+>2. Aula virtual
+>3. Menú y toma de pedidos en restaurantes
+>4. Boliches Nocturnos
+>5. App para cines
+>6. Pedidos y delivery de alimentos
 >7. App para servicios de belleza
-
 
 
 ## Justificación del proyecto
