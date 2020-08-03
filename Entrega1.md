@@ -145,7 +145,7 @@ _**Desventajas:**_
 
 
 >**Ranking**
->1. 
+>1. x
 >2. Oferta y demanda de trabajo
 >3. Aula virtual
 >4. Menú y toma de pedidos en restaurantes
