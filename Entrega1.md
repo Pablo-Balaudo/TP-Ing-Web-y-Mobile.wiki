@@ -201,6 +201,57 @@ La idea es crear una comunidad que produzca contenido de arte pixelado.
 * Algunos canvas no están moderados.
 
 ## Identificación de usuarios
--
-## Escenarios de uso
--
+### Clases
+**Administrador general:**
+* Podrá crear y eliminar categorías en el Foro.
+* Podrá asignarles a los usuarios el rol de "Moderador".
+* Podrá supervisar el contenido inadecuado en la cuadrícula actual o anteriores para posteriormente aplicar las sanciones correspondientes.
+
+**Moderador:**
+* Podrán supervisar el Foro, comentar de forma destacada y eliminar tópicos del mismo.
+* Podrán sugerir a usuarios para asignarles el rol de "Moderador".
+
+**Usuarios:**
+* Podrán realizar acciones de pintar sobre cualquiera de los pixeles, ateniendose a las reglas del juego.
+* Podrán ganar puntos, al pintar, para desbloquear nuevas funcionalidades durante una ronda.
+* Podrán visualizar las cuadrículas anteriores.
+* Podrán acceder y/o crear tópicos en las diferentes categorías, del Foro del sitio web, para actividades/consultas relacionadas con el juego.
+
+**Anónimo (Usuario sin registro):**
+* Podrá visualizar la cuadrícula actual.
+* Podrá visualizar el Foro.
+
+### Perfiles de usuario  
+**Perfil de usuario 1:**
+* _Nombre:_ Carles Herrera.
+* _Edad:_ 21 años.
+* _Intereses:_ dibujo, tecnología.
+* _Objetivo a corto plazo:_ dibujar una versión pixelada de su personaje favorito en la cuadrícula.
+* _Experiencia con la tecnología:_ la carrera que está estudiando se relaciona con la computación.
+
+**Perfil de usuario 2:**
+* _Nombre:_ Alex Tintor.
+* _Edad:_ 15 años.
+* _Intereses:_ dibujo.
+* _Objetivo a corto plazo:_ visualizar la cuadrícula actual que se está pintando.
+* _Experiencia con la tecnología:_ utiliza las redes sociales y a veces Classroom, debido a la cuarentena.
+
+**Perfil de usuario 3**: Foto
+* _Nombre:_ Camila Rodriguez.
+* _Edad:_ 19 años.
+* _Intereses:_ pixel art.
+* _Objetivo a corto plazo:_ crear junto a la comunidad que le sigue una escena elaborada en la cuadrícula.
+* _Experiencia con la tecnología:_ utiliza una tableta de dibujo profesional.
+
+### Escenarios de uso
+**Usuario desea pintar en la cuadrícula**
+
+Carles Herrera quiere empezar a utilizar {Inserte nombre del sitio} para pintar en la cuadrícula una versión pixelada de su personaje favorito. Para lograr lo anterior, entra al sitio desde su computadora, selecciona un pixel a pintar en la cuadrícula y el color deseado, luego confirma su acción. La cuadrícula se verá afectada por su acción y podrá visualizar el resultado en su pantalla. Para seguir pintando deberá seguir las reglas del juego y volver más tarde o usar habilidades (si es que posee los puntos requeridos). Todo esto requiere que Carles Herrera se encuentre logueado en el sitio web, en caso contrario deberá registrarse y confirmar dicho registro con su correo electrónico.
+
+**Anónimo desea ver el progreso de la cuadrícula**
+
+Alex Tintor, navegando por Twitter, encontró a gente hablando de {Inserte nombre del sitio} y le resulto interesante la propuesta. Entonces, ingresó a la página web y pudo visualizar la cuadrícula actual, con el progreso de los usuarios registrados, sin necesidad de registrarse.
+
+**Usuario quiere crear un tópico en el Foro**
+
+Camila Rodriguez es un artista de "pixel art", y le parece divertida la idea de realizar un dibujo más elaborado en la cuadrícula con la ayuda de la gente que la sigue en sus redes sociales y otros usuarios que se sumen a su propuesta desde la propia página. Para ello, estando logueada en el sitio web, puede crear un tópico en la categoría "Grupos" del Foro detallando lo que necesitan hacer los usuarios para crear la pintura deseada.
