@@ -146,10 +146,10 @@ El proyecto consiste en un juego donde los usuarios registrados pueden cambiar d
 
 **Habilidades:**
 
-* Time is Money: Reduce a la mitad el tiempo mínimo actual que tiene un usuario para pintar, hasta llegar a 1h. Es actualizable 5 veces (24hs/12hs/6hs/3hs/1:30h/1h). Habilidad pasiva, no necesita activarse.
-* Pixel Rush: Reemplaza la acción de pintar una casilla, por la de pintar más de 1 casilla a la vez durante 1 min. Es actualizable 4 veces (1/2/3/4/5).
-* Pixel of Life: Pintar una casilla propia del mismo color le da 1 punto de vida. Pintar una casilla de un jugador con la habilidad We are Legion del mismo color le da 1 punto de vida.
-* We are Legion: Otros jugadores con la habilidad Pixel of Life tratan las casillas del jugador como si fueran de ellos. Habilidad pasiva, no necesita activarse. 
+* **Time is Money**: Reduce a la mitad el tiempo mínimo actual que tiene un usuario para pintar, hasta llegar a 1h. Es actualizable 5 veces (24hs/12hs/6hs/3hs/1:30h/1h). Habilidad pasiva, no necesita activarse.
+* **Pixel Rush**: Reemplaza la acción de pintar una casilla, por la de pintar más de 1 casilla a la vez durante 1 min. Es actualizable 4 veces (1/2/3/4/5).
+* **Pixel of Life**: Pintar una casilla propia del mismo color le da 1 punto de vida. Pintar una casilla de un jugador con la habilidad We are Legion del mismo color le da 1 punto de vida.
+* **We are Legion**: Otros jugadores con la habilidad Pixel of Life tratan las casillas del jugador como si fueran de ellos. Habilidad pasiva, no necesita activarse. 
 ## Análisis competitivo
 -
 ## Identificación de usuarios
