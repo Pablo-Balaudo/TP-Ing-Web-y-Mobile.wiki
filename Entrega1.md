@@ -128,7 +128,7 @@ _**Página web:**_ https://proyalquileres.herokuapp.com/
 
 _**Proyecto:**_ Una aplicación para conectar a las personas que necesitan disponer de un bien por un corto período de tiempo, con particulares o empresas que puedan satisfacer esa demanda.
 
-_**Aclaración:**_ La página web se encuentra caída, por lo que solo puedo analizar la documentación que explica en que consiste el proyecto.
+_**Aclaración:**_ La página web se encuentra caída, por lo que solo puedo analizar la documentación que explica en que consiste el proyecto y no sera posible ubicarlo en el Ranking.
 
 _**Ventajas:**_
 + Concepto original y útil que fomenta la libertad económica.
@@ -144,9 +144,17 @@ _**Desventajas:**_
 
 
 
-**Ranking**
-1. Restaurantes
-2. Beauty daily
+>**Ranking**
+>1. 
+>2. Oferta y demanda de trabajo
+>3. Aula virtual
+>4. Menú y toma de pedidos en restaurantes
+>5. Boliches Nocturnos
+>6. App para cines
+>7. App para servicios de belleza
+
+
+
 ## Justificación del proyecto
 -
 ## Análisis competitivo
