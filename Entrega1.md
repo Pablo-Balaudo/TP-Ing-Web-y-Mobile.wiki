@@ -127,7 +127,14 @@ _**Desventajas:**_
 1. Restaurantes
 2. Beauty daily
 ## Justificación del proyecto
-El proyecto consiste en un juego donde los usuarios registrados pueden cambiar de color una casilla de una cuadrícula, efectivamente pintando con un estilo de arte pixelado.
+
+El proyecto consiste en una pagina web que contenga un Juego, una Galería, un Foro, y Misceláneos como Contactos y Acerca De. 
+
+En el Juego los usuarios registrados pueden cambiar de color una casilla de una cuadrícula compartida entre todos. Efectivamente pueden colaborar para pintar un canvas con un estilo de arte pixelado. Dura un tiempo limitado la cuadricula. Cuando esta expire, se la guarda aparte en una Galería para que los usuarios la puedan ver en cualquier momento junto con las anteriores. Luego se vuelve a crear una nueva cuadrícula.
+
+Para facilitar la creación de arte “coherente” (pintar exitosamente un modelo pixelado de Pacman ![](https://upload.wikimedia.org/wikipedia/en/5/5f/Pacman.gif) por ejemplo) y evitar “vandalismo” (jugadores que intenten arruinar los dibujos de los demás), se le da a los jugadores un Foro donde pueden crear distintos temas, ya sea para organizarse entre ellos que dibujo hacer de forma colaborativa, que espacio en la cuadricula va a tomar cada dibujo, tips y ayudas sobre como representar lo que se quiera dibujar con pixeles, avisos, etc. Estos temas pueden estar categorizados, por ejemplo “Grupos” para organizarse en que pintar juntos, “Tutoriales” para principiantes, “Pinacoteca” para comentar y votar sobre que cuadrícula en la Galería es la más interesante, “Deconstrucción” para identificar y explicar a que hace referencia lo que se dibujó, etc.
+
+Los moderadores se encargan de mantener el Foro en orden y pueden ser asignados a una o más categorías. Usuarios viejos y/o de confianza, pueden acercarse a nosotros o a otros moderadores para solicitar el rol y adquirirlo si después de un chequeo general no surge ningún problema.
 
 
 **Reglas:**
