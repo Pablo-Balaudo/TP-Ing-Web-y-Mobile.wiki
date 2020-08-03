@@ -157,8 +157,13 @@ Los moderadores se encargan de mantener el Foro en orden y pueden ser asignados 
 * **Pixel Rush**: Reemplaza la acción de pintar una casilla, por la de pintar más de 1 casilla a la vez durante 1 min. Es actualizable 4 veces (1/2/3/4/5).
 * **Pixel of Life**: Pintar una casilla propia del mismo color le da 1 punto de vida. Pintar una casilla de un jugador con la habilidad We are Legion del mismo color le da 1 punto de vida.
 * **We are Legion**: Otros jugadores con la habilidad Pixel of Life tratan las casillas del jugador como si fueran de ellos. Habilidad pasiva, no necesita activarse. 
+
+
+Inspirado por [r/place](https://www.reddit.com/r/place), se busca algo parecido pero de menor escala, que dure más de 3 días y ofrezca una forma guardar lo creado. Se quiere evitar problemas de spam por bots. Aparte se agregan mecánicas que lo vuelve más interesante e invita la cooperación.
+La idea es crear una comunidad que produzca contenido de arte pixelado.
+
 ## Análisis competitivo
--
+
 ## Identificación de usuarios
 -
 ## Escenarios de uso
