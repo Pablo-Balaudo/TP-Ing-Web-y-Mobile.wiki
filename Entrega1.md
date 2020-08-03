@@ -97,6 +97,27 @@ _**Desventajas:**_
 + La página de inicio posee un visualizador de imágenes que no muestra nada relevante y no muestra una función discernible.
 + La mayoría de las funciones requieren crearse una cuenta e iniciar sesión para poder realizarse, tales como dejar un comentario, votar o siquiera ver el estado de las votaciones, por lo que no puedo comprobar si la pagina web cumple con su objetivo.
 
+### Aula virtual
+
+_**Grupo:**_ 6
+
+_**Integrantes:**_  Jacobo Said, Porchietto Santiago y Trulli Agustín
+
+_**Página web:**_ http://virtualclassroom-3.apphb.com/
+
+_**Proyecto:**_  Un entorno digital perteneciente a UCSE el cual permite que el estudiante acceda al material de estudio, y, a su vez, interactúe con el profesor y con otros estudiantes.
+
+_**Ventajas:**_
++ Brinda bastante información acerca de las materas para inscribirse.
++ Permite realizar búsquedas de materias sin registrarse.
+
+_**Desventajas:**_  
++ No aplica el protocolo HTTPS, por lo que la información enviada y recibida puede encontrarse comprometida.
++ El mail de confirmación de cuenta nunca llega, por lo que ninguna cuenta se puede validar.
++ El idioma de la página web no está bien definido (a veces está en inglés y otras en español).
+
+
+
 ### Alquiler de "cosas" (no inmuebles)
 
 _**Grupo:**_ 8
