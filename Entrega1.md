@@ -1,4 +1,84 @@
 ## Revisión previa
+
+### Boliches Nocturnos
+_**Grupo:**_ 1
+
+_**Integrantes:**_ Aira Juan, Marín Maximiliano, Müller Lautaro
+
+_**Página web:**_ http://todalabola.apphb.com/
+
+_**Proyecto:**_  Una página web de Boliches Nocturnos para informarse sobre los boliches que existen, e incluso si está interesado en conocer las distintas alternativas de una localidad puntual, tendrá la posibilidad de hacerlo, además de poder conocer sobre la infraestructura, ubicación y precios de este.
+
+_**Ventajas:**_
++ Buena interfaz usuario.
++ Buen apartado visual. 
+
+_**Desventajas:**_  
++ Al registrarte como usuario, el mail de confirmación de cuenta nunca llega (quizás se deba a un error que te muestra durante el proceso), por lo que no puedes iniciar sesión ni acceder a la mayoría de las características del sitio.
++ No te permite ver la información de los boliches al menos que estés registrado.
+
+### App para servicios de belleza
+
+_**Grupo:**_ 2
+
+_**Integrantes:**_ Cejas Victoria, Festa Georgina
+
+_**Página web:**_ http://beautydaily.herokuapp.com/
+
+_**Proyecto:**_  un sitio web que le permite a diversos profesionales que brindan servicios de belleza en la ciudad de Rafaela (como cosmetólogos, manicuristas, maquilladores, pedicuras, peluqueros, etc.)
+
+_**Ventajas:**_
++ Concentra varias funcionalidades (gestión de turnos, publicación de productos y promociones) en un solo lugar, resultando en una gran alternativa a las redes sociales convencionales. 
++ Permite realizar búsquedas sin registrarse, cumpliendo su objetivo de dar a conocer el trabajo de los profesionales.
++ Buena interface usuario.
+
+_**Desventajas:**_  
++ Si los usuarios tienen dudas, en el sitio, no existe la posibilidad de comunicarse directamente con un profesional. 
++ Se limita a Rafaela, por lo que restringe el surgir de competidores que abarquen una mayor ubicación.
+
+### Oferta y demanda de trabajo
+
+_**Grupo:**_ 3
+
+_**Integrantes:**_  Iribas Miguel y Rainero Camila
+
+_**Página web:**_ https://serviciosrafaela.herokuapp.com/
+
+_**Proyecto:**_  un sitio web que  facilitar el intercambio de servicios y brindar las condiciones necesarias para la comunicación entre usuarios que necesitan un servicio y aquellos que tienen las condiciones y conocimientos para brindarlo.
+
+_**Ventajas:**_
++ El sitio le brinda suficiente información al usuario para comprender que hace el sitio y como utilizarlo. 
++ Permite realizar búsquedas sin registrarse.
++ Se encuentra bastante completa en lo que respecta a funcionalidades estándares de paginas web de este tipo.
++ Posee un buen sistema para contactar al administrador del sitio para ofrecer sugerencias.
+
+_**Desventajas:**_  
++ El apartado visual no se encuentra muy bien cuidado (mala organización de los textos, por ejemplo).
++ El sistema por el cual uno puede publicar un aviso se encuentra un poco limitado.
+
+### Menú y toma de pedidos en restaurantes
+
+_**Grupo:**_ 4
+
+_**Integrantes:**_  Castellano Santiago, Santi Micaela
+
+_**Página web:**_ https://smrestaurantes.herokuapp.com/
+
+_**Proyecto:**_  Una aplicación web que permite visualizar los restaurantes de la zona, el menú, las sugerencias, opiniones de otras personas, realizar pedidos, reservas, escribir reseñas y abonar.
+
+_**Ventajas:**_
++ Los estadísticos, y su facilidad de consulta, posibilitan un aumento en la productividad de la empresa.
++ Permite realizar búsquedas sin registrarse.
++ Las funcionalidades del sistema, orientadas a la optimización de la atención al cliente, mejoran la experiencia de las personas en los restaurantes.
++ Posee una buena interfaz y un apartado visual cuidado.
+
+_**Desventajas:**_  
++ Se requiere capacitación en mozos y cocineros para utilizar la aplicación.
++ El sistema por el cual uno puede publicar un aviso se encuentra un poco limitado.
++ Ninguna fotografía de restaurante o de comida se puede visualizar.
+
+
+
 ### **App para cines**
 _**Grupo:**_ 5
 
@@ -38,15 +118,10 @@ _**Desventajas:**_
 
 
 
-**Beauty daily**
-(https://github.com/VictoriaCejas/ingenieria-web/wiki/Entrega1)
-* _Positivo:_ El sitio concentra varias funcionalidades (gestión de turnos, publicación de productos y promociones) en un solo lugar, resultando en una gran alternativa a las redes sociales convencionales. Permite realizar búsquedas sin registrarse, cumpliendo su objetivo de dar a conocer el trabajo de los profesionales.
-* _Negativo:_ Si los usuarios tienen dudas, en el sitio, no existe la posibilidad de comunicarse directamente con un profesional. Se limita a Rafaela, por lo que pueden surgir competidores que abarquen una mayor ubicación.
 
-**Restaurantes**
-(https://bitbucket.org/Santiago-Castellano/ing-web/wiki/Entrega1)
-* _Positivo:_ Los estadísticos, y su facilidad de consulta, posibilitan un aumento en la productividad de la empresa. Las funcionalidades del sistema, orientadas a la optimización de la atención al cliente, mejoran la experiencia de las personas en los restaurantes.
-* _Negativo:_ Se requiere capacitación en mozos y cocineros para utilizar la aplicación.
+
+
+
 
 **Ranking**
 1. Restaurantes
