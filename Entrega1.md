@@ -97,42 +97,6 @@ _**Desventajas:**_
 + La página de inicio posee un visualizador de imágenes que no muestra nada relevante y no muestra una función discernible.
 + La mayoría de las funciones requieren crearse una cuenta e iniciar sesión para poder realizarse, tales como dejar un comentario, votar o siquiera ver el estado de las votaciones, por lo que no puedo comprobar si la pagina web cumple con su objetivo.
 
-### Aula virtual
-
-_**Grupo:**_ 6
-
-_**Integrantes:**_  Jacobo Said, Porchietto Santiago y Trulli Agustín
-
-_**Página web:**_ http://virtualclassroom-3.apphb.com/
-
-_**Proyecto:**_  Un entorno digital perteneciente a UCSE el cual permite que el estudiante acceda al material de estudio, y, a su vez, interactúe con el profesor y con otros estudiantes.
-
-_**Ventajas:**_
-+ Brinda bastante información acerca de las materas para inscribirse.
-+ Permite realizar búsquedas de materias sin registrarse.
-
-_**Desventajas:**_  
-+ No aplica el protocolo HTTPS, por lo que la información enviada y recibida puede encontrarse comprometida.
-+ El mail de confirmación de cuenta nunca llega, por lo que ninguna cuenta se puede validar.
-+ El idioma de la página web no está bien definido (a veces está en inglés y otras en español).
-
-### Pedidos y delivery de alimentos
-
-_**Grupo:**_ 7
-
-_**Integrantes:**_  Bitschin Ezequiel, Moreno Agustina y Pastore Federico
-
-_**Página web:**_ https://tp-ingenieria-web.herokuapp.com/
-
-_**Proyecto:**_  Una pagina web para buscar restaurantes y ordenar comida.
-
-_**Ventajas:**_
-+ Posee un apartado estético moderno.
-+ Permite realizar búsquedas sin estar registrado.
-
-_**Desventajas:**_  
-+ Genera un error al intentar registrarse, impidiendo acceder a la mayor parte del contenido del sitio.
-
 ### Alquiler de "cosas" (no inmuebles)
 
 _**Grupo:**_ 8
@@ -143,7 +107,7 @@ _**Página web:**_ https://proyalquileres.herokuapp.com/
 
 _**Proyecto:**_ Una aplicación para conectar a las personas que necesitan disponer de un bien por un corto período de tiempo, con particulares o empresas que puedan satisfacer esa demanda.
 
-_**Aclaración:**_ La página web se encuentra caída, por lo que solo puedo analizar la documentación que explica en que consiste el proyecto y no sera posible ubicarlo en el Ranking.
+_**Aclaración:**_ La página web se encuentra caída, por lo que solo puedo analizar la documentación que explica en que consiste el proyecto.
 
 _**Ventajas:**_
 + Concepto original y útil que fomenta la libertad económica.
@@ -152,18 +116,40 @@ _**Desventajas:**_
 + Puede generar pérdidas económicas para los sectores que fabrican y vender los productos alquilados.
 
 
->**Ranking**
->1. Oferta y demanda de trabajo
->2. Aula virtual
->3. Menú y toma de pedidos en restaurantes
->4. Boliches Nocturnos
->5. App para cines
->6. Pedidos y delivery de alimentos
->7. App para servicios de belleza
 
 
+
+
+
+
+
+**Ranking**
+1. Restaurantes
+2. Beauty daily
 ## Justificación del proyecto
--
+El proyecto consiste en un juego donde los usuarios registrados pueden cambiar de color una casilla de una cuadrícula, efectivamente pintando con un estilo de arte pixelado.
+
+
+**Reglas:**
+
+1. Solos los usuarios registrados (jugadores) pueden pintar en la ronda actual.
+1. Todos los jugadores cuando terminen sus tiempos de espera, pueden pintar o activar una habilidad. 
+1. Todos los jugadores empiezan con un tiempo de espera de 24hs entre cada acción. 
+1. Todos los jugadores ganan puntos pintando una casilla de un color distinto. A no ser que estén usando la habilidad Pixel Rush.
+1. Todos los jugadores pueden cambiar puntos por habilidades.
+1. Todas las casillas empiezan en blanco con 1 punto de vida cada una. Tienen un máximo de 5 puntos de vida.
+1. Todos los jugadores al pintar restan 1 punto de vida a la casilla seleccionada. Si esta termina con un punto de vida igual a 0, su color cambia al color elegido por el jugador (no puede ser el mismo color de la casilla).
+1. La ronda actual expira en 7 días después de activarse.
+1. La ronda actual, al finalizar se bloquea para evitar que sea pintada por jugadores, y se guarda en la Galería junto con el resto de las rondas anteriores, donde todos los usuarios la pueden ver.
+1. Al iniciar una nueva ronda, todos los jugadores pierden sus habilidades.
+
+
+**Habilidades:**
+
+* Time is Money: Reduce a la mitad el tiempo mínimo actual que tiene un usuario para pintar, hasta llegar a 1h. Es actualizable 5 veces (24hs/12hs/6hs/3hs/1:30h/1h). Habilidad pasiva, no necesita activarse.
+* Pixel Rush: Reemplaza la acción de pintar una casilla, por la de pintar más de 1 casilla a la vez durante 1 min. Es actualizable 4 veces (1/2/3/4/5).
+* Pixel of Life: Pintar una casilla propia del mismo color le da 1 punto de vida. Pintar una casilla de un jugador con la habilidad We are Legion del mismo color le da 1 punto de vida.
+* We are Legion: Otros jugadores con la habilidad Pixel of Life tratan las casillas del jugador como si fueran de ellos. Habilidad pasiva, no necesita activarse. 
 ## Análisis competitivo
 -
 ## Identificación de usuarios
