@@ -164,6 +164,42 @@ La idea es crear una comunidad que produzca contenido de arte pixelado.
 
 ## Análisis competitivo
 
+**[Poietic Generator](https://github.com/poietic-generator/poietic-generator-api-ruby)**
+
+**_Ventajas_**:
+* Es escalable respecto a la cantidad de jugadores.
+* Permite copiar el color seleccionado de los pixeles de otros jugadores.
+* Tiene un live chat.
+
+**_Desventajas_**: 
+* Cada jugador solamente puede modificar un espacio finito asignado.
+* El jugador no puede elegir la posición de la cuadrícula.
+* Obtener un video del historial de una sesión lleva tiempo.
+
+**[Pixel Place](https://pixelplace.io/)**
+
+**_Ventajas_**:
+* Sin tiempo de espera para pintar.
+* Múltiples canvas activos.
+* Tiene un live chat.
+
+**_Desventajas_**: 
+* No pixel protectorio.
+* Algunos canvas no están moderados.
+* El chat solamente acepta inglés.
+
+**[pxls.space](http://www.pxls.space/)**
+
+**_Ventajas_**:
+* Tiene un Live chat.
+* Protección contra bots y spam.
+* Se registran lapsos de tiempo y otros tipos de información de análisis.
+
+**_Desventajas_**: 
+* Cuantos más jugadores haya, más largo es el tiempo de espera para pintar.
+* Los canvas se guardan en servidores de terceros.
+* Algunos canvas no están moderados.
+
 ## Identificación de usuarios
 -
 ## Escenarios de uso
