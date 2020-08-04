@@ -259,11 +259,10 @@ La idea es crear una comunidad que produzca contenido de arte pixelado.
 **Usuarios:**
 * Podrán realizar acciones de pintar sobre cualquiera de los pixeles, ateniendose a las reglas del juego.
 * Podrán ganar puntos, al pintar, para desbloquear nuevas funcionalidades durante una ronda.
-* Podrán visualizar las cuadrículas anteriores.
 * Podrán acceder y/o crear tópicos en las diferentes categorías, del Foro del sitio web, para actividades/consultas relacionadas con el juego.
 
 **Anónimo (Usuario sin registro):**
-* Podrá visualizar la cuadrícula actual.
+* Podrán visualizar las cuadrículas anteriores.
 * Podrá visualizar el Foro.
 
 ### Perfiles de usuario  
