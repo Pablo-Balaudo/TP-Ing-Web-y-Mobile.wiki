@@ -254,6 +254,7 @@ La idea es crear una comunidad que produzca contenido de arte pixelado.
 
 **Moderador:**
 * Podrán supervisar el Foro, comentar de forma destacada y eliminar tópicos del mismo.
+* Podrán supervisar la cuadrícula actual y aquellas guardadas en la Galería.
 * Podrán sugerir a usuarios para asignarles el rol de "Moderador".
 
 **Usuarios:**
