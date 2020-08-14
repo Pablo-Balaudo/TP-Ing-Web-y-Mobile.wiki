@@ -209,6 +209,7 @@ La idea es crear una comunidad que produzca contenido de arte pixelado.
 
 ## Análisis competitivo
 
+### Competencia directa
 **[Poietic Generator](https://github.com/poietic-generator/poietic-generator-api-ruby)**
 
 **_Ventajas_**:
@@ -244,6 +245,16 @@ La idea es crear una comunidad que produzca contenido de arte pixelado.
 * Cuantos más jugadores haya, más largo es el tiempo de espera para pintar.
 * Los canvas se guardan en servidores de terceros.
 * Algunos canvas no están moderados.
+
+### Competencia indirecta
+
+**[Tumblr](https://www.tumblr.com/)**
+
+Tumblr es una red social de microblogs donde los usuarios pueden postear textos, imagenes, videos y audios. 
+En este caso artistas pueden postear sus propias creaciones de pixel-art en varios formatos como GIF, y permitir a los usuarios de la plataforma compartirlas para darle más reconocimiento a los autores. 
+![GIF](https://64.media.tumblr.com/8a06ecb4439ed07491959141b8d0863d/tumblr_ozth0ga3EL1qze3hdo1_r1_500.gifv)
+
+Made by [1041uuu](https://1041uuu.tumblr.com/)
 
 ## Identificación de usuarios
 ### Clases
