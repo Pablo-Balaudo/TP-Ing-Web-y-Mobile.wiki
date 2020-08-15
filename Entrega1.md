@@ -1,4 +1,4 @@
-## Revisión previa
+# Revisión previa
 
 ### Boliches Nocturnos
 _**Grupo:**_ 1
@@ -171,7 +171,7 @@ _**Desventajas:**_
 
 
 
-## Justificación del proyecto
+# Justificación del proyecto
 
 El proyecto consiste en una pagina web que contenga un Juego, una Galería, un Foro, y Misceláneos como Contactos y Acerca De. 
 
@@ -210,9 +210,12 @@ Los moderadores se encargan de mantener el Foro, el Juego y la Galería en orden
 Inspirado por [r/place](https://www.reddit.com/r/place), se busca algo parecido pero de menor escala, que dure más de 3 días y ofrezca una forma guardar lo creado. Se quiere evitar problemas de spam por bots. Aparte se agregan mecánicas que lo vuelve más interesante e invita la cooperación.
 La idea es crear una comunidad que produzca contenido de arte pixelado.
 
-## Análisis competitivo
 
-### Competencia directa
+
+# Análisis competitivo
+
+## Competencia online directa
+
 **[Poietic Generator](https://github.com/poietic-generator/poietic-generator-api-ruby)**
 
 **_Ventajas_**:
@@ -249,7 +252,7 @@ La idea es crear una comunidad que produzca contenido de arte pixelado.
 * Los canvas se guardan en servidores de terceros.
 * Algunos canvas no están moderados.
 
-### Competencia indirecta
+## Competencia online indirecta
 
 **[Tumblr](https://www.tumblr.com/)**
 
@@ -259,8 +262,80 @@ En este caso artistas pueden postear sus propias creaciones de pixel-art en vari
 
 Made by [1041uuu](https://1041uuu.tumblr.com/)
 
-## Identificación de usuarios
-### Clases
+**[Pixilart](https://www.pixilart.com/)**
+
+**_Ventajas_**:
+* Ofrece un gran numero de herramientas para crear contenido artístico individual. 
+* Su comunidad resalta por ser muy activa.
+* No se limita únicamente a imágenes con estilo Pixel's (También permite crear gifs, comics ).
+
+**_Desventajas_**: 
+* No ofrece características o herramientas para que mas de un usuario colabore en la misma obra.
+* Carece de un foro publico, pues se enfoca mas en ser una galería para Pixel art.
+* Al haber un gran numero de obras, la galería principal solo muestra las obras mas votadas, por lo que dificulta a los nuevos usuario el mostrar sus trabajos.
+
+**[Pixel Art: Colorear por números](https://play.google.com/store/apps/details?id=com.europosit.pixelcoloring&hl=es)**
+
+**_Ventajas_**:
+* Ofrece un gran numero de herramientas para crear contenido artístico individual. 
+* No se limita solo al arte bidimensionales (herramientas para crear obras en tres dimensiones, u obras con movimiento).
+* Permite sacar una foto y convertirla en un Pixel art.
+
+**_Desventajas_**: 
+* No ofrece características o herramientas para que mas de un usuario colabore en la misma obra (se enfoca mas en la individualidad).
+* Carece de un foro publico, pues se enfoca mas en ser una galería y herramienta para crear Pixel art.
+* Es exclusivo de tecnologías móviles (No se puede emplear si no es por celular).
+
+
+## Competencia Offline
+
+### Libros para colorear estilo Pixel Art
+
+**_Ventajas_**:
+* De fácil adquisición y trasporte.
+* Cuenta con plantillas de diseños pre-diseñados, con indicadores pasa saber que cuadriculas pintar y de que color.
+* Permite conservar la privacidad de tus obras si así lo deseas.
+
+**_Desventajas_**: 
+* La mayoría de las plantillas diseñadas suelen ser simples y poco imaginativas.
+* Es necesario comprar previamente fibras o lapices de los colores que desees utilizar (un costo adicional al del libro en si).
+* Una vez que te equivocas coloreando, resulta difícil retroceder el dibujo a su estado previo (sin mencionar que se suele desechar todo el dibujo).
+* Para poder mostrar tus obras a tus conocidos, debe ser presencial o por medio del envío de una foto (proceso del cual deberás encargarte por tus propios medios).
+* Resulta incomodo que mas de un individuo trabaje en la mismo obras al mismo tiempo (pues el medio fue diseñado originalmente para uno solo).
+
+
+### Espacios públicos para graffitis cooperativos 
+
+**_Ventajas_**:
+* Ofrece mas libertades en lo que respecta a estilos artísticos aplicables.
+* Aveces hay casos en los que se les remunera económicamente a los participantes.
+
+**_Desventajas_**: 
+* Los artistas se encuentran mas condicionados por sus recursos para pintar (aerosoles, pintura, moldes, etc.).
+* Para poder pintar, se necesita ir presencialmente al muro que actuara de lienzo, y contar con la autorización del dueño de este.
+* Una vez que te equivocas coloreando, resulta difícil retroceder el dibujo a su estado previo (sin mencionar que es fácil para cualquiera que lo vea pintar encima).
+* Resulta menos mantenible a causa de los factores climáticos y naturales.
+
+
+### Galerías de arte 
+
+**_Ventajas_**:
+* Ofrece mas libertades en lo que respecta a estilos artísticos aplicables.
+* Se les suele remunerar económicamente a los que muestran sus obras.
+* Es una buena forma de darse a conocer en el circuito del arte profesional.
+
+**_Desventajas_**: 
+* Los artistas se encuentran mas condicionados por sus recursos para pintar.
+* Suele ser un medio muy exclusivo o con pocas visitas (por falta de publicidad).
+* El medio no suele incentivar la colaboración de múltiples artistas desconocidos entre sí.
+
+
+
+
+# Identificación de usuarios
+
+
+## Clases
 **Administrador general:**
 * Podrá crear y eliminar categorías en el Foro.
 * Podrá asignarles a los usuarios el rol de "Moderador".
@@ -280,7 +355,8 @@ Made by [1041uuu](https://1041uuu.tumblr.com/)
 * Podrán visualizar las cuadrículas anteriores.
 * Podrá visualizar el Foro.
 
-### Perfiles de usuario  
+
+## Perfiles de usuario  
 **Perfil de usuario 1:**
 * _Nombre:_ Carles Herrera.
 * _Edad:_ 21 años.
@@ -302,7 +378,7 @@ Made by [1041uuu](https://1041uuu.tumblr.com/)
 * _Objetivo a corto plazo:_ crear junto a la comunidad que le sigue una escena elaborada en la cuadrícula.
 * _Experiencia con la tecnología:_ utiliza una tableta de dibujo profesional.
 
-## Escenarios de uso
+# Escenarios de uso
 **Usuario desea pintar en la cuadrícula**
 
 Carles Herrera quiere empezar a utilizar "My Little Pixel" para pintar en la cuadrícula una versión pixelada de su personaje favorito. Para lograr lo anterior, entra al sitio desde su computadora, selecciona un pixel a pintar en la cuadrícula y el color deseado, luego confirma su acción. La cuadrícula se verá afectada por su acción y podrá visualizar el resultado en su pantalla. Para seguir pintando deberá seguir las reglas del juego y volver más tarde o usar habilidades (si es que posee los puntos requeridos). Todo esto requiere que Carles Herrera se encuentre logueado en el sitio web, en caso contrario deberá registrarse y confirmar dicho registro con su correo electrónico.
