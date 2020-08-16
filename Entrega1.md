@@ -252,6 +252,8 @@ La idea es crear una comunidad que produzca contenido de arte pixelado.
 * Los canvas se guardan en servidores de terceros.
 * Algunos canvas no están moderados.
 
+![Canvas 38](https://pxlsfiddle.com/pxlsarchive/canvas38/final.png)
+
 ## Competencia online indirecta
 
 **[Tumblr](https://www.tumblr.com/)**
@@ -270,9 +272,9 @@ Made by [1041uuu](https://1041uuu.tumblr.com/)
 * No se limita únicamente a imágenes con estilo Pixel's (También permite crear gifs, comics ).
 
 **_Desventajas_**: 
-* No ofrece características o herramientas para que mas de un usuario colabore en la misma obra.
-* Carece de un foro publico, pues se enfoca mas en ser una galería para Pixel art.
-* Al haber un gran numero de obras, la galería principal solo muestra las obras mas votadas, por lo que dificulta a los nuevos usuario el mostrar sus trabajos.
+* No ofrece características o herramientas para que más de un usuario colabore en la misma obra.
+* Carece de un foro público, pues se enfoca más en ser una galería para Pixel art.
+* Al haber un gran numero de obras, la galería principal solo muestra las obras mas votadas, por lo que dificulta a los nuevos usuarios el mostrar sus trabajos.
 
 **[Pixel Art: Colorear por números](https://play.google.com/store/apps/details?id=com.europosit.pixelcoloring&hl=es)**
 
