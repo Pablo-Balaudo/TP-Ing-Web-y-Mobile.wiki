@@ -228,6 +228,8 @@ La idea es crear una comunidad que produzca contenido de arte pixelado.
 * El jugador no puede elegir la posición de la cuadrícula.
 * Obtener un video del historial de una sesión lleva tiempo.
 
+![](https://i.ytimg.com/vi/T3ABTF_STpI/maxresdefault.jpg)
+
 **[Pixel Place](https://pixelplace.io/)**
 
 **_Ventajas_**:
