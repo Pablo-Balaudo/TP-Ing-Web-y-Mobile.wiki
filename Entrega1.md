@@ -341,23 +341,25 @@ Made by [1041uuu](https://1041uuu.tumblr.com/)
 
 ## Clases
 **Administrador general:**
-* Podrá crear y eliminar categorías en el Foro.
-* Podrá asignarles a los usuarios el rol de "Moderador".
-* Podrá supervisar el contenido inadecuado en la cuadrícula actual o anteriores para posteriormente aplicar las sanciones correspondientes.
+* Podrá crear/eliminar categorías en el Foro.
+* Podrá asignar/quitar el rol de "Moderador" a los usuarios.
+* Podrá imponer sanciones (si lo considera necesario) a los usuarios denunciados por otros usuarios.
 
 **Moderador:**
-* Podrán supervisar el Foro, comentar de forma destacada y eliminar tópicos del mismo.
-* Podrán supervisar la cuadrícula actual y aquellas guardadas en la Galería.
-* Podrán sugerir a usuarios para asignarles el rol de "Moderador".
+* Podrán moderar el Foro, comentar de forma destacada y eliminar tópicos del mismo.
+* Podrán moderar la cuadrícula actual.
+* Podrán sugerir a usuarios para que sean asignados como moderadores.
+* Podrá imponer sanciones a los usuarios que hagan uso indebido de la cuadrícula.
 
 **Usuarios:**
 * Podrán realizar acciones de pintar sobre cualquiera de los pixeles, ateniendose a las reglas del juego.
-* Podrán ganar puntos, al pintar, para desbloquear nuevas funcionalidades durante una ronda.
-* Podrán acceder y/o crear tópicos en las diferentes categorías, del Foro del sitio web, para actividades/consultas relacionadas con el juego.
+* Podrán ganar puntos al pintar.
+* Podrán desbloquear/potenciar habilidades utilizando sus puntos durante una misma ronda.
+* Podrán acceder/crear tópicos en las diferentes categorías, del Foro del sitio web, para actividades/consultas relacionadas con el juego.
 
 **Anónimo (Usuario sin registro):**
-* Podrán visualizar las cuadrículas anteriores.
-* Podrá visualizar el Foro.
+* Podrán visualizar el Foro.
+* Podrán visualizar la cuadrícula actual y la Galería.
 
 
 ## Perfiles de usuario  
@@ -366,6 +368,7 @@ Made by [1041uuu](https://1041uuu.tumblr.com/)
 * _Edad:_ 21 años.
 * _Intereses:_ dibujo, tecnología.
 * _Objetivo a corto plazo:_ dibujar una versión pixelada de su personaje favorito en la cuadrícula.
+* _Accede desde:_ su PC de escritorio.
 * _Experiencia con la tecnología:_ la carrera que está estudiando se relaciona con la computación.
 
 **Perfil de usuario 2:**
@@ -373,24 +376,29 @@ Made by [1041uuu](https://1041uuu.tumblr.com/)
 * _Edad:_ 15 años.
 * _Intereses:_ dibujo.
 * _Objetivo a corto plazo:_ visualizar la cuadrícula actual que se está pintando.
+* _Accede desde:_ su celular.
 * _Experiencia con la tecnología:_ utiliza las redes sociales y a veces Classroom, debido a la cuarentena.
 
-**Perfil de usuario 3**: Foto
+**Perfil de usuario 3:**
 * _Nombre:_ Camila Rodriguez.
 * _Edad:_ 19 años.
 * _Intereses:_ pixel art.
-* _Objetivo a corto plazo:_ crear junto a la comunidad que le sigue una escena elaborada en la cuadrícula.
+* _Objetivo a corto plazo:_ crear junto a la comunidad una escena elaborada en la cuadrícula.
+* _Accede desde:_ su PC de escritorio.
 * _Experiencia con la tecnología:_ utiliza una tableta de dibujo profesional.
 
 # Escenarios de uso
 **Usuario desea pintar en la cuadrícula**
 
-Carles Herrera quiere empezar a utilizar "My Little Pixel" para pintar en la cuadrícula una versión pixelada de su personaje favorito. Para lograr lo anterior, entra al sitio desde su computadora, selecciona un pixel a pintar en la cuadrícula y el color deseado, luego confirma su acción. La cuadrícula se verá afectada por su acción y podrá visualizar el resultado en su pantalla. Para seguir pintando deberá seguir las reglas del juego y volver más tarde o usar habilidades (si es que posee los puntos requeridos). Todo esto requiere que Carles Herrera se encuentre logueado en el sitio web, en caso contrario deberá registrarse y confirmar dicho registro con su correo electrónico.
+Un usuario quiere empezar a utilizar "My Little Pixel" para pintar en la cuadrícula, junto a otras personas, un personaje que le gusta. Para lograr lo anterior, entra al sitio desde su computadora y consulta en la categoría "Grupos" si hay gente interesada en su idea. Una vez hayan sido coordinadas las acciones necesarias, el usuario selecciona un pixel a pintar en la cuadrícula con el color deseado. La cuadrícula se verá afectada por su acción y podrá visualizar el resultado en su pantalla. Para seguir pintando deberá seguir las reglas del juego y volver más tarde o usar habilidades (si es que las desbloqueo). Todo esto requiere que el usuario se encuentre logueado en el sitio web, en caso contrario deberá registrarse y confirmar dicho registro con su correo electrónico.
 
-**Anónimo desea ver el progreso de la cuadrícula**
+**Anónimo desea ver las cuadrículas anteriores en la galería**
 
-Alex Tintor, navegando por Twitter, encontró a gente hablando de "My Little Pixel" y le resulto interesante la propuesta. Entonces, ingresó a la página web y pudo visualizar la cuadrícula actual, con el progreso de los usuarios registrados, sin necesidad de registrarse.
+Un usuario, navegando por Twitter, encontró a gente hablando de "My Little Pixel" y le resulto interesante la propuesta. Ingresó a la página web desde su computadora y, haciendo click sobre "Galería", pudo visualizar todas las cuadrículas con el progreso de los usuarios sin necesidad de registrarse.
 
-**Usuario quiere crear un tópico en el Foro**
+**Moderador detecta un dibujo inapropiado en la cuadrícula**
 
-Camila Rodriguez es un artista de "pixel art", y le parece divertida la idea de realizar un dibujo más elaborado en la cuadrícula con la ayuda de la gente que la sigue en sus redes sociales y otros usuarios que se sumen a su propuesta desde la propia página. Para ello, estando logueada en el sitio web, puede crear un tópico en la categoría "Grupos" del Foro detallando lo que necesitan hacer los usuarios para crear la pintura deseada.
+Un usuario, al supervisar la cuadrícula, notó que se estaba formando un dibujo indecente en un lugar en particular. Ante esto, seleccionó los pixeles correspondientes y les asigno el color por defecto al iniciar la ronda, evitando así el dibujo inapropiado. Si dicha situación se repite con frecuencia, podrá visualizar los usuarios que más contribuyeron en dichos pixeles para aplicarles la sanción correspondiente (por ejemplo, impedirles jugar por X tiempo). Para realizar estas acciones, el usuario debe estar logueado y tener el rol "Moderador" del sitio web.
+
+**Administrador asigna el rol a un usuario**
+El administrador del sitio, que debe estar logueado en la página, revisa en un apartado las recomendaciones de usuarios que los moderadores le han hecho. Al revisar el perfil y su participación en el juego (facilitada en estas recomendaciones), decide asignarles o no el rol de moderador si realmente es necesario para el sitio.
