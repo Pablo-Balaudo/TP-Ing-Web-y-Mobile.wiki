@@ -401,4 +401,5 @@ Un usuario, navegando por Twitter, encontró a gente hablando de "My Little Pixe
 Un usuario, al supervisar la cuadrícula, notó que se estaba formando un dibujo indecente en un lugar en particular. Ante esto, seleccionó los pixeles correspondientes y les asigno el color por defecto al iniciar la ronda, evitando así el dibujo inapropiado. Si dicha situación se repite con frecuencia, podrá visualizar los usuarios que más contribuyeron en dichos pixeles para aplicarles la sanción correspondiente (por ejemplo, impedirles jugar por X tiempo). Para realizar estas acciones, el usuario debe estar logueado y tener el rol "Moderador" del sitio web.
 
 **Administrador asigna el rol a un usuario**
+
 El administrador del sitio, que debe estar logueado en la página, revisa en un apartado las recomendaciones de usuarios que los moderadores le han hecho. Al revisar el perfil y su participación en el juego (facilitada en estas recomendaciones), decide asignarles o no el rol de moderador si realmente es necesario para el sitio.
