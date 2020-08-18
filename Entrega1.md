@@ -356,6 +356,7 @@ Made by [1041uuu](https://1041uuu.tumblr.com/)
 * Podrán ganar puntos al pintar.
 * Podrán desbloquear/potenciar habilidades utilizando sus puntos durante una misma ronda.
 * Podrán acceder/crear tópicos en las diferentes categorías, del Foro del sitio web, para actividades/consultas relacionadas con el juego.
+* Podrán bloquear a otros usuarios y ocultar comentarios para sí mismos, esto no afectará al resto.
 
 **Anónimo (Usuario sin registro):**
 * Podrán visualizar el Foro.
