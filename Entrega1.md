@@ -343,13 +343,13 @@ Made by [1041uuu](https://1041uuu.tumblr.com/)
 **Administrador general:**
 * Podrá crear/eliminar categorías en el Foro.
 * Podrá asignar/quitar el rol de "Moderador" a los usuarios.
-* Podrá imponer sanciones (si lo considera necesario) a los usuarios denunciados por otros usuarios.
+* Podrá bloquear/desbloquear a los usuarios y moderadores que hagan uso indebido del sitio.
 
 **Moderador:**
 * Podrán moderar el Foro, comentar de forma destacada y eliminar tópicos del mismo.
 * Podrán moderar la cuadrícula actual.
 * Podrán sugerir a usuarios para que sean asignados como moderadores.
-* Podrá imponer sanciones a los usuarios que hagan uso indebido de la cuadrícula.
+* Podrá bloquear/desbloquear a los usuarios que hagan uso indebido de la cuadrícula.
 
 **Usuarios:**
 * Podrán realizar acciones de pintar sobre cualquiera de los pixeles, ateniendose a las reglas del juego.
