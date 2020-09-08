@@ -8,6 +8,6 @@
 ![](https://ibb.co/qgJNg8w)
 
 ### Diagrama dueño del pixel
-![](https://ibb.co/hY6Y8K2)
+![](https://i.postimg.cc/G2hWSGxW/Diagrama-Pixel-Due-o.png)
 
 # Diagrama de paginas
