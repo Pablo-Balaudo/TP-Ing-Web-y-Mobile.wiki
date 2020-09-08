@@ -2,7 +2,7 @@
 
 # Diagrama flujo de estados
 ### Diagrama lienzo
-![](https://ibb.co/SN4nBmG)
+![](https://i.postimg.cc/mrwxw8C3/Diagrama-Lienzo.png)
 
 ### Diagrama HP del pixel
 ![](https://ibb.co/qgJNg8w)
