@@ -13,3 +13,4 @@
 
 # Diagrama de paginas
 ![](https://i.postimg.cc/sgb84bMZ/Diagrama-Pixel-HP.png)
+* Para realizar dichas acciones, el usuario debe estar logueado. En el caso de resetear el lienzo, se requiere que el usuario sea admin.
