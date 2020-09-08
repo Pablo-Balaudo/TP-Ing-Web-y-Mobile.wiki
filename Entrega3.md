@@ -1,5 +1,7 @@
 # Diagrama modelo de datos
 
+![](https://ibb.co/0y3yrZ6)
+
 # Diagrama flujo de estados
 ### Diagrama lienzo
 ![](https://i.postimg.cc/mrwxw8C3/Diagrama-Lienzo.png)
