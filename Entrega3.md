@@ -12,4 +12,4 @@
 ![](https://i.postimg.cc/G2hWSGxW/Diagrama-Pixel-Due-o.png)
 
 # Diagrama de paginas
-https://i.postimg.cc/sgb84bMZ/Diagrama-Pixel-HP.png
+![](https://i.postimg.cc/sgb84bMZ/Diagrama-Pixel-HP.png)
