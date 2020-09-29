@@ -16,7 +16,7 @@
 ![](https://i.postimg.cc/G2hWSGxW/Diagrama-Pixel-Due-o.png)
 
 ## Diagramas de habilidades
-ACLARACIÓN: Los usuarios pueden utilizar habilidades para tener mayor incidencia. Sin embargo, para premiar a aquellos que utilicen la página regularmente, las mismas deben desbloquearse/potenciarse en función de los puntos que se consigan por acciones de pintar. Al inicio de una ronda, todos los usuarios tendrán únicamente la habilidad "Time is Money" que le permite pintar un pixel cada 24 horas.
+ACLARACIÓN: Los usuarios pueden utilizar habilidades para tener mayor incidencia sobre el lienzo. Sin embargo, para premiar a aquellos que utilicen la página regularmente, las mismas deben desbloquearse/potenciarse en función de los puntos que se consigan por acciones de pintar. Al inicio de una ronda, todos los usuarios tendrán únicamente la habilidad "Time is Money" que le permite pintar un pixel cada 24 horas.
 
 ### Diagrama de Pixel of Life:
 ![](https://i.ibb.co/17FhGzx/Diagrama-Pixel-of-Life.png)
