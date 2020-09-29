@@ -1,12 +1,12 @@
 # Diagramas de flujos de estados
-### Diagrama de usuario
+### Diagrama Estado_Usuario de Usuario
 ![](https://i.ibb.co/YXgN35r/Diagrama-Usuario.png)
 * Usuario activo: usuarios que se han registrado en el sitio y han verificado su correo electrónico. También se incluye a los administradores, que no requieren de dicha verificación.
 * Usuario pendiente de verificación:_ usuarios que se han registrado pero no verificaron su correo electrónico aún.
 * Usuario bloqueado: usuarios que ven limitada su experiencia al realizar un uso indebido del sitio, el criterio para bloquear depende del admnistrador/moderador.
 * Usuario eliminado: son aquellos usuarios que han solicitado una eliminación de su cuenta.
 
-### Diagrama de asignacion de moderador:
+### Diagrama Estado_Moderador de Usuario
 ![](https://i.ibb.co/dkNMF8f/Diagrama-Asignacion-Moderador.png)
 * Al ser asignado como moderador, el usuario puede acceder a las funcionalidades definidas para el mismo.
 
