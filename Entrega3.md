@@ -12,9 +12,6 @@
 * Sin importar el HP que posea un pixel, una vez que se reinicie el lienzo y empiece otra ronda, todos pasaran a tener 1 HP.
 * Las transiciones del "Pixel (HP = 1)" al "Pixel (HP = 2)", y viceversa, se aplican de igual forma para los demás estados. Por motivos de visualización colocamos "...".
 
-### Diagrama owner de Pixel
-![](https://i.postimg.cc/G2hWSGxW/Diagrama-Pixel-Due-o.png)
-
 # Diagrama de paginas
 ![](https://i.ibb.co/K29gcT7/Flujo-p-ginas.png)
 * Para todas estas acciones, el usuario debe estar logueado.
