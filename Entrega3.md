@@ -3,7 +3,7 @@
 [![Modelo.png](https://i.postimg.cc/YSqgQypQ/Modelo.png)](https://postimg.cc/75dfk9JL)
 
 # Diagrama flujo de estados
-### Diagrama estado de Lienzo
+### Diagrama Estado_Lienzo de Lienzo
 ![](https://i.postimg.cc/mrwxw8C3/Diagrama-Lienzo.png)
 
 ### Diagrama vidas de Pixel
