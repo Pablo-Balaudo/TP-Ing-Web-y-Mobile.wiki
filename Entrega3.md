@@ -3,32 +3,17 @@
 [![Modelo.png](https://i.postimg.cc/YSqgQypQ/Modelo.png)](https://postimg.cc/75dfk9JL)
 
 # Diagrama flujo de estados
-### Diagrama lienzo
+### Diagrama estado de Lienzo
 ![](https://i.postimg.cc/mrwxw8C3/Diagrama-Lienzo.png)
 
-### Diagrama HP del pixel
+### Diagrama vidas de Pixel
 ![](https://i.ibb.co/4V78np0/HP-Pixel.png)
 * Al empezar una ronda, el pixel cuenta con 1 punto de vida (HP), el cual irá variando en función de las acciones de pintar de los usuarios. El HP máximo que podrá alcanzar un pixel será 5.
 * Sin importar el HP que posea un pixel, una vez que se reinicie el lienzo y empiece otra ronda, todos pasaran a tener 1 HP.
 * Las transiciones del "Pixel (HP = 1)" al "Pixel (HP = 2)", y viceversa, se aplican de igual forma para los demás estados. Por motivos de visualización colocamos "...".
 
-### Diagrama dueño del pixel
+### Diagrama owner de Pixel
 ![](https://i.postimg.cc/G2hWSGxW/Diagrama-Pixel-Due-o.png)
-
-## Diagramas de habilidades
-ACLARACIÓN: Los usuarios pueden utilizar habilidades para tener mayor incidencia sobre el lienzo. Sin embargo, para premiar a aquellos que utilicen la página regularmente, las mismas deben desbloquearse/potenciarse en función de los puntos que se consigan por acciones de pintar. Al inicio de una ronda, todos los usuarios tendrán únicamente la habilidad "Time is Money" que le permite pintar un pixel cada 24 horas.
-
-### Diagrama de Pixel of Life:
-![](https://i.ibb.co/17FhGzx/Diagrama-Pixel-of-Life.png)
-
-### Diagrama de Pixel Rush:
-![](https://i.ibb.co/WHnPhCW/Diagrama-Pixel-Rush.png)
-
-### Diagrama de Time is Money:
-![](https://i.ibb.co/87N2xk7/Diagrama-Time-is-Money.png)
-
-### Diagrama de We Are Legion:
-![](https://i.ibb.co/CWqgnsT/Diagrama-We-Are-Legion.png)
 
 # Diagrama de paginas
 ![](https://i.ibb.co/K29gcT7/Flujo-p-ginas.png)
