@@ -1,6 +1,6 @@
 # Diagrama modelo de datos
 
-![](https://i.ibb.co/mHF4kQt/Untitled-Document.png)
+![](https://i.ibb.co/X3HFgVC/erd.png)
 
 # Diagrama flujo de estados
 ### Diagrama Estado_Lienzo de Lienzo
